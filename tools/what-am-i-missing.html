@@ -86,6 +86,31 @@
       <div class="finder-beta">Beta · Covers the most commonly missed Sandfalls and Bone Beach items</div>
     </section>
 
+    <style>
+    #completion-check{background:#20253a;color:#fff5dd;border:1px solid #af925a;border-radius:16px;padding:18px;margin:20px 0;line-height:1.55}
+    #completion-check summary{font-size:1.15rem;cursor:pointer;font-weight:bold;color:#ffda8b}
+    #completion-check label{display:grid;gap:4px;min-width:0}
+    #completion-check select,#completion-check button{font:inherit;padding:9px;border-radius:8px;border:0;color:#192138;background:#fffbef;min-width:0}
+    #completion-check button{background:#ffda8b;cursor:pointer;margin-bottom:10px}
+    #completion-check a{color:#ffda8b;text-decoration:underline}
+    #completion-check ol{list-style:decimal;padding-left:24px}
+    #completion-check li{margin:9px 0}
+    </style>
+    <details id="completion-check">
+      <summary>Stuck at 99%? Build a cleanup plan</summary>
+      <p>Use your in-game counters to decide what to check first. This does not read your save.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px">
+        <label>Menu completion<select><option value="99">99%</option><option>Below 99%</option><option>Not sure</option></select></label>
+        <label>Missing item<select><option>Not sure</option><option value="trinket">Trinket</option><option value="room">Other collectible</option></select></label>
+        <label>Sold a trinket?<select><option>Not sure</option><option>Yes</option><option value="no">No</option></select></label>
+        <label>Finished the story?<select><option>No</option><option value="yes">Yes</option></select></label>
+        <label>Region<select><option value="other">Other / unknown</option><option value="sandfalls">Sandfalls</option><option value="bone-beach">Bone Beach</option></select></label>
+      </div>
+      <ol aria-live="polite"></ol>
+      <button type="button" hidden>Use this region in the finder ↓</button>
+      <div><a href="../blog/all-trinket-locations.html">Trinket locations</a> · <a href="../blog/100-percent-cleanup-checklist.html">Cleanup checklist</a> · <a href="https://www.reddit.com/r/MinaTheHollower/comments/1tzzwil/">Player report</a></div>
+    </details>
+    <script src="../assets/js/completion-check.js" defer></script>
     <div class="finder-progress" aria-label="Finder progress">
       <div class="finder-progress__item is-active" data-progress="1">
         <div class="finder-progress__bar"></div>
