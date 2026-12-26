@@ -475,11 +475,11 @@
         ["interactive map", "map tracker", "location tracker"],
         "tools/interactive-map.html"
       ],
-      [["map", "maps", "region", "regions", "atlas"], "database/maps/index.html"],
-      [["boss", "bosses"], "database/bosses/index.html"],
-      [["weapon", "weapons"], "database/weapons/index.html"],
-      [["sidearm", "sidearms"], "database/sidearms/index.html"],
-      [["trinket", "trinkets"], "database/trinkets/index.html"],
+      [["map", "maps", "region", "regions", "atlas"], "database/maps/"],
+      [["boss", "bosses"], "database/bosses/"],
+      [["weapon", "weapons"], "database/weapons/"],
+      [["sidearm", "sidearms"], "database/sidearms/"],
+      [["trinket", "trinkets"], "database/trinkets/"],
       [["build planner", "build"], "tools/build-planner.html"],
       [["quiz"], "tools/build-quiz.html"],
       [["what am i missing", "missing item", "missing"], "tools/what-am-i-missing.html"],
@@ -490,8 +490,8 @@
       [["mistake", "mistakes"], "blog/mistakes.html"],
       [["secret", "secrets"], "blog/hidden-secrets.html"],
       [["mechanic", "mechanics"], "blog/hidden-mechanics.html"],
-      [["blog", "guide", "guides"], "blog/index.html"],
-      [["tool", "tools"], "tools/index.html"],
+      [["blog", "guide", "guides"], "blog/"],
+      [["tool", "tools"], "tools/"],
       [["about"], "about.html"]
     ];
 
@@ -519,7 +519,7 @@
         }
       }
 
-      window.location.href = root + "index.html";
+      window.location.href = "/";
     });
   }
 
