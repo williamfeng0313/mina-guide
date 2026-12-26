@@ -1,18 +1,23 @@
 // The script is shared across public pages, with one GA4 stream per production site.
 (() => {
   const domain = 'minahollower.com';
+  const clarityId = 'zyxbsch24t';
   const id = 'G-84VL90Q353';
   if (location.protocol !== 'https:' ||
       ![domain, 'www.' + domain].includes(location.hostname) ||
       document.getElementById('site-analytics-preferences')) return;
 
-  const key = domain + '.analytics.v1';
+  const key = domain + '.analytics.v2';
   const indonesian = /^\/id(\/|$)/.test(location.pathname);
   const labels = indonesian
-    ? ['Izinkan cookie Google Analytics untuk mengukur kunjungan dan penggunaan situs?', 'Privasi', 'Tolak', 'Izinkan', 'Pengaturan analitik']
-    : ['Allow Google Analytics cookies to measure visits and how people use this site?', 'Privacy', 'Decline', 'Allow', 'Analytics settings'];
+    ? ['Izinkan cookie Google Analytics dan Microsoft Clarity untuk mengukur kunjungan dan merekam klik serta guliran dengan teks halaman disamarkan?', 'Privasi', 'Tolak', 'Izinkan', 'Pengaturan analitik']
+    : ['Allow Google Analytics and Microsoft Clarity cookies to measure visits and record clicks and scrolling with page text masked?', 'Privacy', 'Decline', 'Allow', 'Analytics settings'];
   let choice;
-  try { choice = localStorage.getItem(key); } catch { return; }
+  try {
+    choice = localStorage.getItem(key);
+    // A previous refusal still applies. Earlier GA-only consent does not cover recordings.
+    if (!choice && localStorage.getItem(domain + '.analytics.v1') === 'no') choice = 'no';
+  } catch { return; }
   const panel = document.createElement('aside');
   panel.id = 'site-analytics-preferences';
   panel.setAttribute('aria-label', labels[4]);
@@ -27,16 +32,22 @@
     el.addEventListener('click', onClick);
     return el;
   }
+  function stopAnalytics() {
+    window['ga-disable-' + id] = true;
+    if (typeof window.clarity === 'function') {
+      window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+    }
+  }
   function set(value) {
     try { localStorage.setItem(key, value); } catch {
       if (choice === 'yes' && value === 'no') {
-        window['ga-disable-' + id] = true;
+        stopAnalytics();
       }
       panel.textContent = indonesian ? 'Pilihan tidak dapat disimpan.' : 'Your choice could not be saved.';
       return;
     }
     if (choice === 'yes' && value === 'no') {
-      window['ga-disable-' + id] = true;
+      stopAnalytics();
       location.reload();
       return;
     }
@@ -76,6 +87,17 @@
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(tag);
+
+    // Mask dynamic text (including calculator results) before capture starts.
+    document.body.setAttribute('data-clarity-mask', 'true');
+    window.clarity = window.clarity || function () {
+      (window.clarity.q = window.clarity.q || []).push(arguments);
+    };
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+    const tracker = document.createElement('script');
+    tracker.async = true;
+    tracker.src = 'https://www.clarity.ms/tag/' + clarityId;
+    document.head.append(tracker);
   }
   if (choice === 'yes' || choice === 'no') compact();
   else ask();
