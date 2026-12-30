@@ -452,6 +452,9 @@
     };
 
     const exactRoutes = [
+      [["shovel knight final","shovel of hope final","enchantress","remnant of fate","shield knight"],"blog/shovel-knight-final-boss.html"],
+      [["music sheet","shovel knight music","shovel of hope music","music lover","song scroll"],"blog/shovel-knight-music-sheets.html"],
+      [["shovel knight achievement","shovel of hope achievement","shovel knight feat","shovel of hope feat","true shovelry","shovel knight trophy"],"blog/shovel-knight-achievements.html"],
       [["king knight"],"blog/shovel-knight-bosses.html#king"],
       [["specter knight"],"blog/shovel-knight-bosses.html#specter"],
       [["plague knight"],"blog/shovel-knight-bosses.html#plague"],
@@ -469,8 +472,7 @@
       [["war horn"],"blog/shovel-knight-hidden-items.html#war-horn"],
       [["mobile gear"],"blog/shovel-knight-hidden-items.html#mobile-gear"],
       [["propeller dagger"],"blog/shovel-knight-hidden-items.html#propeller-dagger"],
-      [["music sheet"],"blog/shovel-knight-hidden-items.html#sheets"],
-      [["shovel knight hidden","shovel knight music","shovel knight relic locations","shovel of hope hidden","chester chest"],"blog/shovel-knight-hidden-items.html"],
+      [["shovel knight hidden","shovel knight relic locations","shovel of hope hidden","chester chest"],"blog/shovel-knight-hidden-items.html"],
       [["final guard"],"blog/shovel-knight-equipment.html#final-guard"],
       [["conjurer's coat"],"blog/shovel-knight-equipment.html#conjurers-coat"],
       [["dynamo mail"],"blog/shovel-knight-equipment.html#dynamo-mail"],
