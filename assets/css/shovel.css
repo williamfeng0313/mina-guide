@@ -1,1 +1,20 @@
 *{box-sizing:border-box}body{background:#091723;color:#ece5cd;margin:0;font:18px/1.68 Georgia,serif}main{max-width:850px;margin:auto;padding:24px clamp(18px,5vw,50px) 60px}a{color:#ffd480;text-underline-offset:4px}nav,header,footer,small,label,button,select,#progress,#answer{font:600 15px/1.6 system-ui}nav{display:flex;gap:12px 22px;flex-wrap:wrap;border-bottom:1px solid #426075;padding:12px 0 24px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}nav a[aria-current]{color:#88e6ef}header{margin:48px 0 28px;color:#88e6ef;letter-spacing:.12em}h1,h2{line-height:1.12;font-family:Georgia,serif;color:#fff4d8;letter-spacing:-.025em}h1{font-size:clamp(36px,6vw,62px);margin:14px 0 24px}h2{font-size:clamp(25px,4vw,32px);margin:38px 0 12px}aside{padding:24px;margin:28px 0;background:#122c40;border:1px solid #426075;border-top:4px solid #e8b457}aside h2{margin:0}input,progress{accent-color:#78e4d7}progress{width:100%;height:12px}label{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;border-bottom:1px solid #395566}input{width:21px;height:21px;flex-shrink:0}select{max-width:55%;padding:9px}small{display:block;margin-top:16px;color:#acd0df}footer{margin-top:45px;border-top:1px solid #426075;padding-top:20px;color:#b7c9d5}footer a{display:block;margin-bottom:8px}#answer{color:#9df7dc}
+.fieldbook section,.fieldbook .find{border:1px solid #36546a;background:#102638;padding:clamp(16px,4vw,30px);margin:20px 0;border-radius:6px;scroll-margin-top:12px}
+.fieldbook section h2,.fieldbook section h3,.fieldbook section small{margin:6px 0}
+.fieldbook h3{color:#9be6df;line-height:1.3}
+.fieldbook section h2{margin-bottom:20px}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}
+.quick a,summary,output{font:600 16px/1.5 system-ui}
+.quick a{text-decoration:none;background:#183649;padding:12px;border-left:3px solid #d6a14b}
+.quick a:hover{background:#24536a}
+.fieldbook summary{cursor:pointer;color:#ffd480;padding:12px 0}
+.fieldbook label{cursor:pointer}
+.fieldbook input{flex:none}
+.fieldbook label:has(input[type=checkbox]:checked){color:#8de6ce}
+.fieldbook output{display:block;margin-top:16px;color:#8de6ce}
+.fieldbook fieldset{border:0;min-width:0;padding:0;margin:20px 0}
+.fieldbook legend{font:bold 20px Georgia;color:#ffd480}
+.fieldbook label b{margin-left:auto;font-variant-numeric:tabular-nums}
+#purse{height:auto;width:50%;padding:10px;font:18px system-ui;border-radius:5px;border:0}
+.fieldbook .find{margin:10px 0;padding:5px 18px}
+.fieldbook footer details{margin-bottom:20px}
