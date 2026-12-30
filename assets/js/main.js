@@ -452,6 +452,9 @@
     };
 
     const exactRoutes = [
+      [["shovel knight co-op", "shovel knight coop", "shovel of hope co-op"], "blog/shovel-knight-co-op.html"],
+      [["shovel knight checkpoint", "shovel of hope checkpoint"], "blog/shovel-knight-checkpoints.html"],
+      [["shovel knight", "shovel of hope"], "blog/shovel-knight.html"],
       [["loner's landing", "loners landing"], "database/maps/loners-landing.html"],
       [["southern outskirts", "southern outskirt"], "database/maps/southern-outskirts.html"],
       [["ossex"], "database/maps/ossex.html"],

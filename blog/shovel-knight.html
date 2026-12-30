@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shovel Knight: Shovel of Hope beginner guide | MinaHollower</title><meta name="description" content="Start Shovel of Hope with a five-step checklist. Learn the Shovel Drop, choose health or magic, equip a Relic and decide when to keep a checkpoint."><link rel="canonical" href="https://www.minahollower.com/blog/shovel-knight.html">
+<link rel="stylesheet" href="../assets/css/shovel.css"><script defer src="/assets/js/site-analytics.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shovel Knight: Shovel of Hope beginner guide","description":"Start Shovel of Hope with a five-step checklist. Learn the Shovel Drop, choose health or magic, equip a Relic and decide when to keep a checkpoint.","url":"https://www.minahollower.com/blog/shovel-knight.html","inLanguage":"en","author":{"@type":"Organization","name":"MinaHollower"}}</script></head>
+<body><main><nav aria-label="Guide chapters"><a href="../index.html">← MinaHollower</a><a aria-current="page" href="shovel-knight.html">Shovel Knight beginner guide</a><a href="shovel-knight-checkpoints.html">Checkpoints & gold</a><a href="shovel-knight-co-op.html">Local co-op</a></nav>
+<header>SHOVEL OF HOPE &nbsp; / &nbsp; 01<h1>Shovel Knight: Shovel of Hope beginner guide</h1></header>
+
+<p>Playing <strong>Shovel of Hope</strong> on its own or inside Treasure Trove? Start here. These steps cover the original blue knight campaign. Other campaigns use different moves and items.</p>
+<aside><h2>Your first session</h2><p id="progress" aria-live="polite">0 / 5 complete</p><progress max="5" value="0"></progress>
+<label><input type="checkbox" value="0"> Land a Shovel Drop on a safe stretch</label><label><input type="checkbox" value="1"> Finish a stage and return to the map</label><label><input type="checkbox" value="2"> Check the village reminder on the map</label><label><input type="checkbox" value="3"> Choose a health or magic upgrade</label><label><input type="checkbox" value="4"> Equip a Relic and test its cost</label>
+<small id="storage">Checked steps stay in this browser.</small></aside>
+<h2>1. How do I bounce instead of swinging?</h2>
+<p>Jump first. While airborne, press Down to point the shovel beneath you. Practice on an enemy over solid ground. Line up the landing before you press Down, then use the bounce to reach the next ledge. If you keep swinging sideways, check that you’re pressing Down in the air.</p>
+<h2>2. When can I safely stop playing?</h2>
+<p>Finish a stage and wait for the world map before quitting. The game saves on returning to the map after a clear. If you’re midway through a tough stage, <a href="shovel-knight-checkpoints.html">check what Return to Map resets</a> before using it.</p>
+<h2>3. What should I do in the village?</h2>
+<p>On the map, check the reminder for items you can hand in. Take a Meal Ticket to the Gastronomer for more maximum health. Visit the Magicist to expand the magic meter. Choose based on the last room that stopped you.</p>
+<h2>4. Should I prioritize health or magic?</h2>
+<p>If enemies wear you down while your magic stays full, prioritize health and practice using your Relic earlier. If you routinely run dry before the hardest part of a room, more magic may be the better investment. For repeated falls into pits, practice the jump first.</p>
+<h2>5. Why can’t I use a Relic?</h2>
+<p>You start without one. Once you find one, open the Relics tab, highlight it and check its function. Try Up plus your attack button in a safe room. Check your bindings if you changed the controls. Compare the magic meter before and after one use. Different Relics consume different amounts.</p>
+<p>Playing with a friend? <a href="shovel-knight-co-op.html">Set up a second controller and plan your first revive.</a></p>
+<script>
+const list=[...document.querySelectorAll('aside input')],key='mh:shovel:hope:steps:v1';
+function sync(save){const done=list.filter(x=>x.checked).map(x=>x.value);document.querySelector('progress').value=done.length;document.querySelector('#progress').textContent=done.length+' / 5 complete';if(save)try{localStorage.setItem(key,JSON.stringify(done))}catch{document.querySelector('#storage').textContent='Progress lasts only for this visit.'}}
+try{const done=JSON.parse(localStorage.getItem(key)||'[]');list.forEach(x=>x.checked=done.includes(x.value))}catch{}
+list.forEach(x=>x.onchange=()=>sync(true));sync(false)
+</script>
+<footer>Sources from Yacht Club Games
+<a href="https://www.yachtclubgames.com/blog/shovel-knight-shovel-of-hope-instruction-manual/">Shovel of Hope instruction manual ↗</a>
+Independent fan guide. Unaffiliated with Yacht Club Games.</footer></main></body></html>

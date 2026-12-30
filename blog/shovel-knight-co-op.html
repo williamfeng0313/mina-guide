@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shovel Knight co-op: how to join and revive | MinaHollower</title><meta name="description" content="Get player two into Shovel of Hope, check whether a revive is possible, and see how the two players split health and share gold."><link rel="canonical" href="https://www.minahollower.com/blog/shovel-knight-co-op.html">
+<link rel="stylesheet" href="../assets/css/shovel.css"><script defer src="/assets/js/site-analytics.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shovel Knight co-op: how to join and revive","description":"Get player two into Shovel of Hope, check whether a revive is possible, and see how the two players split health and share gold.","url":"https://www.minahollower.com/blog/shovel-knight-co-op.html","inLanguage":"en","author":{"@type":"Organization","name":"MinaHollower"}}</script></head>
+<body><main><nav aria-label="Guide chapters"><a href="../index.html">← MinaHollower</a><a href="shovel-knight.html">Shovel Knight beginner guide</a><a href="shovel-knight-checkpoints.html">Checkpoints & gold</a><a aria-current="page" href="shovel-knight-co-op.html">Local co-op</a></nav>
+<header>SHOVEL OF HOPE &nbsp; / &nbsp; 03<h1>Shovel Knight co-op: how to join and revive</h1></header>
+
+<p><strong>Start on Profile Select or the Level Map.</strong> Use the join prompt at the upper left, then activate the second controller. If a player left from the pause menu, return to one of those two screens to join again.</p>
+<h2>How do I bring my partner back?</h2>
+<p>Wait for the surviving player to stand safely on solid ground. The fallen player presses Jump. A revive divides the survivor’s remaining health equally. With less than one full bubble left, a revive is unavailable.</p>
+<aside><h2>Can we revive now?</h2><label>Survivor’s health <select id="hp"><option value="0.5">Half a bubble</option><option value="1">1 bubble</option><option value="2">2 bubbles</option><option value="3">3 bubbles</option><option selected value="4">4 bubbles</option><option value="5">5 bubbles</option><option value="6">6 bubbles</option><option value="7">7 bubbles</option><option value="8">8 bubbles</option></select></label>
+<label><input type="checkbox" checked id="safe">Standing on safe ground</label>
+<p id="answer" role="status">Press Jump to revive. Each player gets 2 bubbles.</p></aside>
+<script>
+const health=document.querySelector('#hp'),ground=document.querySelector('#safe');
+function check(){const v=Number(health.value);document.querySelector('#answer').textContent=v<1?'Wait for more health. You need at least one full bubble.':!ground.checked?'Let the survivor land somewhere safe first.':'Press Jump to revive. Each player gets '+(v/2)+(v===2?' bubble.':' bubbles.')}
+health.onchange=ground.onchange=check;check()
+</script>
+<h2>Who should take the next apple?</h2>
+<p>Food heals the player who takes it. Gold goes into a shared pool. Let the player with less health take the apple, and let whoever has the safer approach collect a dropped money bag.</p>
+<h2>How do we cross a tricky gap together?</h2>
+<p>Agree who jumps first. Have one player stand still on safe ground. The other jumps above them and presses Down to bounce off their partner. Take turns near narrow ledges because a friendly shovel strike can knock a partner off balance even though the hit itself costs no health.</p>
+<p>If one player falls repeatedly, let the survivor finish the difficult section before splitting health. <a href="shovel-knight-checkpoints.html">Keep the checkpoint</a> while learning the timing.</p>
+<footer>Sources from Yacht Club Games
+<a href="https://www.yachtclubgames.com/blog/shovel-knight-shovel-of-hope-instruction-manual/">Shovel of Hope instruction manual ↗</a><a href="https://www.yachtclubgames.com/blog/shovel-of-hope-co-op-instruction-manual/">Co-op manual ↗</a>
+Independent fan guide. Unaffiliated with Yacht Club Games.</footer></main></body></html>
