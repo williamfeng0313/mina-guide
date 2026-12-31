@@ -452,6 +452,18 @@
     };
 
     const exactRoutes = [
+      [["black knight","you're fired"],"blog/shovel-knight-black-knight.html"],
+      [["forest of phasing"],"blog/shovel-knight-hidden-stages.html#forest"],
+      [["knuckler's quarry","knucklers quarry"],"blog/shovel-knight-hidden-stages.html#quarry"],
+      [["frigid flight"],"blog/shovel-knight-hidden-stages.html#flight"],
+      [["hall of champions"],"blog/shovel-knight-hidden-stages.html#hall"],
+      [["shovel knight hidden stage","shovel knight hidden level","shovel knight secret level","shovel knight secret stage","shovel knight optional","shovel of hope hidden stage","shovel of hope hidden level","shovel knight side stage"],"blog/shovel-knight-hidden-stages.html"],
+      [["reize"],"blog/shovel-knight-wandering-knights.html#reize"],
+      [["the baz","baz fight","baz boss"],"blog/shovel-knight-wandering-knights.html#baz"],
+      [["phantom striker"],"blog/shovel-knight-wandering-knights.html#phantom"],
+      [["mr. hat","mr hat"],"blog/shovel-knight-wandering-knights.html#hat"],
+      [["shovel knight wandering","shovel of hope wandering","wandering knight","wandering boss","wandering traveler","well met"],"blog/shovel-knight-wandering-knights.html"],
+      [["shovel knight new game","shovel of hope new game","shovel knight ng+","shovel knight ng plus","shovel of hope ng+","shovel of hope ng plus"],"blog/shovel-knight-new-game-plus.html"],
       [["shovel knight final","shovel of hope final","enchantress","remnant of fate","shield knight"],"blog/shovel-knight-final-boss.html"],
       [["music sheet","shovel knight music","shovel of hope music","music lover","song scroll"],"blog/shovel-knight-music-sheets.html"],
       [["shovel knight achievement","shovel of hope achievement","shovel knight feat","shovel of hope feat","true shovelry","shovel knight trophy"],"blog/shovel-knight-achievements.html"],
