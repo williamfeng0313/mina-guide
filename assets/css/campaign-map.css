@@ -10,3 +10,11 @@
 .fieldbook label.slot{padding:10px 4px;gap:5px;justify-content:center;background:#183649;border:1px solid #395566;border-radius:5px}
 .fieldbook label.slot:has(:checked){background:#123e42;border-color:#8de6ce}
 .entry:target{border-color:#ffd480}
+.atlas{margin:1em 0 1.3em}
+.atlas img{display:block;width:100%;height:auto;border:1px solid #416275;border-radius:8px}
+.atlas .enlarge{display:block;cursor:zoom-in}
+.atlas .enlarge:hover img{border-color:#ffcf74}
+.atlas figcaption{display:flex;align-items:center;gap:8px;justify-content:space-between;font:500 14px/1.4 system-ui;color:#b4cedb;padding-top:6px}
+.atlas figcaption a{white-space:nowrap;padding:6px 0}
+.atlas-info a{display:block;padding:4px 0}
+@media(max-width:580px){.atlas{margin-inline:-12px}.atlas figcaption{padding-inline:4px;font-size:13px}}
