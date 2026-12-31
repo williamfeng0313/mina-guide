@@ -452,6 +452,9 @@
     };
 
     const exactRoutes = [
+      [["plague of shadows","plague knight campaign","play as plague knight","plague knight controls","plague knight walkthrough","bomb burst","cipher coin","bomb builds","plague knight builds","瘟疫骑士"],"blog/shovel-knight-plague-of-shadows.html"],
+      [["specter of torment","specter knight campaign","play as specter knight","specter knight controls","specter knight walkthrough","dash slash","red skull","will skull","hover plume","spectre of torment","幽灵骑士"],"blog/shovel-knight-specter-of-torment.html"],
+      [["king of cards","king knight campaign","play as king knight","king knight controls","king knight walkthrough","joustus","merit medal","shoulder bash","rat rope","国王骑士"],"blog/shovel-knight-king-of-cards.html"],
       [["black knight","you're fired"],"blog/shovel-knight-black-knight.html"],
       [["forest of phasing"],"blog/shovel-knight-hidden-stages.html#forest"],
       [["knuckler's quarry","knucklers quarry"],"blog/shovel-knight-hidden-stages.html#quarry"],
